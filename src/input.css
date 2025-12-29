@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --spacing-mContainer: 1320px;
+  --color-primary: #67B02E;
+  --color-ncolor: #74787C;
+  --color-icolor: #F1F1F1;
+  --color-nblack: #141414;
+  --font-tfamily: "Jost", sans-serif; 
+
+}
